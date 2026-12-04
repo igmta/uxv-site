@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "about": "Artists shown in Photo > Art Gallery in the UXV apps. Add an artist with their name and site address; set enabled to false, or remove the entry, to take them out. Each artist must have signed the UXV artist display agreement first.",
+  "groups": [
+    {
+      "id": "artists",
+      "title": "Artists",
+      "entries": [
+        {
+          "id": "maria-pehlivanova",
+          "name": "Maria Pehlivanova",
+          "site": "https://xwac.us",
+          "enabled": true,
+          "order": 10
+        }
+      ]
+    }
+  ]
+}
